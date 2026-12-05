@@ -46,7 +46,7 @@ function findTitleProperty(
 }
 
 function extractTitle(property: PropertyValue | undefined): string {
-	if (!property || property.type !== "title") {
+	if (property?.type !== "title") {
 		return "Untitled";
 	}
 	const raw = property.title.map((t) => t.plain_text).join("") || "Untitled";
@@ -58,7 +58,7 @@ function extractDate(property: PropertyValue | undefined): {
 	end: Date | null;
 	allDay: boolean;
 } | null {
-	if (!property || property.type !== "date" || !property.date) {
+	if (property?.type !== "date" || !property.date) {
 		return null;
 	}
 
@@ -80,7 +80,7 @@ function extractDate(property: PropertyValue | undefined): {
 }
 
 function extractRichText(property: PropertyValue | undefined): string | null {
-	if (!property || property.type !== "rich_text") {
+	if (property?.type !== "rich_text") {
 		return null;
 	}
 	const text = property.rich_text.map((t) => t.plain_text).join("");

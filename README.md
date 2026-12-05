@@ -18,6 +18,7 @@ A Node.js application that connects to a Notion database containing calendar eve
 ### Database Requirements
 
 Your Notion database should have:
+
 - A **Title** property (default name: "Name") for event names
 - A **Date** property (default name: "Date") for event dates
 - Optional: A **Rich Text** property for descriptions
@@ -25,17 +26,17 @@ Your Notion database should have:
 
 ## Configuration
 
-| Variable | Required | Default | Description |
-|----------|----------|---------|-------------|
-| `NOTION_API_KEY` | Yes | - | Notion integration token |
-| `NOTION_DATABASE_ID` | Yes | - | Target database ID |
-| `CALENDAR_TOKEN` | No | - | Secret token to protect the feed URL (recommended) |
-| `PORT` | No | 3000 | HTTP server port |
-| `CACHE_TTL` | No | 300 | Cache duration in seconds |
-| `NOTION_PROPERTY_TITLE` | No | "Name" | Property name for event title |
-| `NOTION_PROPERTY_DATE` | No | "Date" | Property name for event date |
-| `NOTION_PROPERTY_DESCRIPTION` | No | - | Property name for description |
-| `NOTION_PROPERTY_LOCATION` | No | - | Property name for location |
+| Variable                      | Required | Default | Description                                        |
+| ----------------------------- | -------- | ------- | -------------------------------------------------- |
+| `NOTION_API_KEY`              | Yes      | -       | Notion integration token                           |
+| `NOTION_DATABASE_ID`          | Yes      | -       | Target database ID                                 |
+| `CALENDAR_TOKEN`              | No       | -       | Secret token to protect the feed URL (recommended) |
+| `PORT`                        | No       | 3000    | HTTP server port                                   |
+| `CACHE_TTL`                   | No       | 300     | Cache duration in seconds                          |
+| `NOTION_PROPERTY_TITLE`       | No       | "Name"  | Property name for event title                      |
+| `NOTION_PROPERTY_DATE`        | No       | "Date"  | Property name for event date                       |
+| `NOTION_PROPERTY_DESCRIPTION` | No       | -       | Property name for description                      |
+| `NOTION_PROPERTY_LOCATION`    | No       | -       | Property name for location                         |
 
 ### Protecting the calendar feed
 
@@ -79,11 +80,11 @@ pnpm start
 
 ## API Endpoints
 
-| Method | Path | Description |
-|--------|------|-------------|
-| GET | `/calendar.ics` | Returns the iCal feed (when `CALENDAR_TOKEN` is not set) |
-| GET | `/calendar/<token>.ics` | Returns the iCal feed (when `CALENDAR_TOKEN` is set) |
-| GET | `/health` | Health check (returns 200 OK) |
+| Method | Path                    | Description                                              |
+| ------ | ----------------------- | -------------------------------------------------------- |
+| GET    | `/calendar.ics`         | Returns the iCal feed (when `CALENDAR_TOKEN` is not set) |
+| GET    | `/calendar/<token>.ics` | Returns the iCal feed (when `CALENDAR_TOKEN` is set)     |
+| GET    | `/health`               | Health check (returns 200 OK)                            |
 
 ## Docker
 
