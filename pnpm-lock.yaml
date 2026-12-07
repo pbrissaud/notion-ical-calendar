@@ -10,7 +10,7 @@ importers:
     dependencies:
       '@notionhq/client':
         specifier: ^5.0.0
-        version: 5.32.0
+        version: 5.34.0
       ical-generator:
         specifier: ^10.0.0
         version: 10.2.0(@types/node@25.9.12)
@@ -283,8 +283,8 @@ packages:
       '@emnapi/core': ^1.7.1 || 2.0.0-beta.2
       '@emnapi/runtime': ^1.7.1 || 2.0.0-beta.2
 
-  '@notionhq/client@5.32.0':
-    resolution: {integrity: sha512-LyZvKSiynL3Kh8d3iBaRkrvZc7hnYoMHSi53av4tKprLX89tCKdfvnvKsX4Vc+Lu2GyecBqMU0m7LEr6gLlMCA==}
+  '@notionhq/client@5.34.0':
+    resolution: {integrity: sha512-kNDZ6QAW13Lh0i44O5HKA4IqJR78zt/aQy/hf+8qlkPyeiHqVdEiLyxLbeyycCONZYH7swNxqDx8h7xwtToNaQ==}
     engines: {node: '>=22'}
 
   '@oxc-project/types@0.156.0':
@@ -946,7 +946,7 @@ snapshots:
       '@tybys/wasm-util': 0.10.4
     optional: true
 
-  '@notionhq/client@5.32.0': {}
+  '@notionhq/client@5.34.0': {}
 
   '@oxc-project/types@0.156.0': {}
 
